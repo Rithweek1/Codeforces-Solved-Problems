@@ -16,3 +16,6 @@ All solved problems organized by pattern/category.
 - [Maximum Product Subarray](./LeetCode/Medium/Maximum%20Product%20Subarray) - *Medium*
 - [Majority Element II](./LeetCode/Medium/Majority%20Element%20II) - *Medium*
 - [Maximum Subarray](./LeetCode/Medium/Maximum%20Subarray) - *Medium*
+
+## parity
+- [Codeforces Problem](./Codeforces/Unknown/Codeforces%20Problem) - *Unknown*

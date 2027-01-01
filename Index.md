@@ -11,3 +11,6 @@ All solved problems organized by pattern/category.
 
 ## Dynamic Programming
 - [Codeforces Problem](./Codeforces/Unknown/Codeforces%20Problem) - *Unknown*
+
+## Arrays & Hashing
+- [Maximum Subarray](./LeetCode/Medium/Maximum%20Subarray) - *Medium*

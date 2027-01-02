@@ -15,6 +15,7 @@ All solved problems organized by pattern/category.
 - [Codeforces Problem](./Codeforces/Unknown/Codeforces%20Problem) - *Unknown*
 
 ## Arrays & Hashing
+- [Next Permutation](./LeetCode/Medium/Next%20Permutation) - *Medium*
 - [Maximum Product Subarray](./LeetCode/Medium/Maximum%20Product%20Subarray) - *Medium*
 - [Majority Element II](./LeetCode/Medium/Majority%20Element%20II) - *Medium*
 - [Maximum Subarray](./LeetCode/Medium/Maximum%20Subarray) - *Medium*

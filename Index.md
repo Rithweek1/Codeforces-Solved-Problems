@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Two Pointers
+- [Sort 0s, 1s and 2s](./GeeksForGeeks/Medium/Sort%200s%201s%20and%202s) - *Medium*
 - [Codeforces Problem](./Codeforces/Unknown/Codeforces%20Problem) - *Unknown*
 
 ## gcd
